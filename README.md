@@ -1,9 +1,9 @@
 | # | Topic | Notes | Practice | Status |
 |---|---|---|---|---|
-| 01 | Fine-tuning LLMs (LoRA) | [notes](01-fine-tuning-llms-lora/notes.md) | [nb](01-fine-tuning-llms-lora/Fine_tune_an_LLM_w_LoRA.ipynb) |
-| 02 | Prompt Engineering | [notes](02-prompt-engineering/notes.md) | [nb](02-prompt-engineering/automatic_grader_example.ipynb) |
-| 03 | Hugging Face Transformers | [notes](03-huggingface-transformers/notes.md) | [nb](03-huggingface-transformers/NLP_with_Transformers.ipynb) |
-| 04 | OpenAI API | [notes](04-openai-api/notes.md) | [nb](04-openai-api/openai_api_demo.ipynb) | 
+| 01 | OpenAI API | [notes](01-openai-api/notes.md) | [nb](01-openai-api/openai_api_demo.ipynb) | 
+| 02 | Hugging Face Transformers | [notes](02-huggingface-transformers/notes.md) | [nb](02-huggingface-transformers/NLP_with_Transformers.ipynb) |
+| 03 | Prompt Engineering | [notes](03-prompt-engineering/notes.md) | [nb](03-prompt-engineering/automatic_grader_example.ipynb) |
+| 04 | Fine-tuning LLMs (LoRA) | [notes](04-fine-tuning-llms-lora/notes.md) | [nb](04-fine-tuning-llms-lora/Fine_tune_an_LLM_w_LoRA.ipynb) |
 
  
 ## Repo Structure
