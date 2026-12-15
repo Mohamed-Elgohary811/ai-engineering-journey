@@ -14,7 +14,6 @@ Each topic lives in its own numbered folder:
 NN-topic-name/
 ├── notes.md          # My notes, in my own words
 ├── practice.ipynb    # Hands-on practice
-└── project-*/        # (optional) a larger project for the topic
 ```
  
 ## Projects
