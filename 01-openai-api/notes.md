@@ -57,7 +57,7 @@ print(reply, resp.usage.total_tokens)
  
 ## Common Mistakes
 - **Old SDK syntax.** `openai.ChatCompletion.create` was removed in `openai>=1.0`. Use `client.chat.completions.create`.
-- **Deprecated models and parameters.** `gpt-3.5-turbo` is a legacy model. Newer models may use `max_completion_tokens` instead of `max_tokens`, and some do not accept a custom `temperature`. Check the current docs.
+- **Deprecated models and parameters.** `gpt-3.5-turbo` is a legacy model. Newer models may use `max_completion_tokens` instead of `max_tokens`, and some do not accept a custom `temperature`.
 - **Reusing a polluted message list.** The "crank the temperature" cell reused `messages_list` after the first loop had already appended four replies, so it wasn't a clean experiment. Copy the list before each experiment.
 - **Secrets in the repo.** `from sk import my_sk` is fine locally, but never commit `sk.py`. Use an environment variable and `.gitignore`.
 - **Ignoring cost.** `n=5` multiplies the completion tokens you pay for, and a growing message list increases prompt tokens on every turn.
