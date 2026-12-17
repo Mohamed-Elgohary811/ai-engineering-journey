@@ -6,19 +6,19 @@ A detailed plan for every topic. Tick `[x]` as you finish each item.
  
 ### 01 · Fine-tuning LLMs (LoRA)
 - [x] Notebook: Fine_tune_an_LLM_w_LoRA
-- [ ] Write `notes.md` (LoRA summary, rank, alpha, target modules)
+- [x] Write `notes.md` (LoRA summary, rank, alpha, target modules)
  
 ### 02 · Prompt Engineering
 - [x] Notebook: automatic_grader_example
-- [ ] Write `notes.md` (techniques + how to evaluate a prompt)
+- [x] Write `notes.md` (techniques + how to evaluate a prompt)
  
 ### 03 · Hugging Face Transformers
 - [x] Notebook: NLP_with_Transformers
-- [ ] Write `notes.md` (tokenizers, pipelines, models)
+- [x] Write `notes.md` (tokenizers, pipelines, models)
  
 ### 04 · OpenAI API
 - [x] Notebook: openai_api_demo
-- [ ] Write `notes.md` (chat completions, parameters, structured outputs)
+- [x] Write `notes.md` (chat completions, parameters, structured outputs)
  
 ## 🔄 Up Next
  
