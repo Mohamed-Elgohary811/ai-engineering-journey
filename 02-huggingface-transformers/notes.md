@@ -71,7 +71,7 @@ print(tok.batch_decode(ids, skip_special_tokens=True)[0])
 - **Reloading a 2.3 GB model repeatedly.** The notebook loads BigBird three times. Load once, and pass options at load time.
 - **Forgetting `skip_special_tokens=True`**, which leaves tokens like `<pad>` and `</s>` in the decoded text.
 - **Leaving generation settings at default.** Set `max_new_tokens`, `num_beams`, and similar options explicitly for better summaries.
-- **No `HF_TOKEN`.** Unauthenticated downloads work but are rate-limited. Set a token for faster, more reliable downloads.
+- **No `HF_TOKEN`.** Unauthenticated downloads work but are rate-limited. Set a token for faster, more reliable downloads. (V.I)
  
 ## Review Questions
 1. What three things does `pipeline` do for you automatically?
